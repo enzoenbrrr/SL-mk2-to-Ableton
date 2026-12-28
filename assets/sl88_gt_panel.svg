@@ -1,0 +1,410 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 572" width="1280" height="572" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgCanvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0F14"/>
+      <stop offset="100%" stop-color="#090B0F"/>
+    </linearGradient>
+    <linearGradient id="orangeTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF963D"/>
+      <stop offset="55%" stop-color="#F76E11"/>
+      <stop offset="100%" stop-color="#C84E06"/>
+    </linearGradient>
+    <linearGradient id="chassisBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272A33"/>
+      <stop offset="7%" stop-color="#1C1F26"/>
+      <stop offset="18%" stop-color="#15171C"/>
+      <stop offset="100%" stop-color="#0F1116"/>
+    </linearGradient>
+    <linearGradient id="glassBezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1015"/>
+      <stop offset="12%" stop-color="#050608"/>
+      <stop offset="100%" stop-color="#020304"/>
+    </linearGradient>
+    <radialGradient id="knobCap" cx="36%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#3E4350"/>
+      <stop offset="52%" stop-color="#1E2129"/>
+      <stop offset="100%" stop-color="#0E1015"/>
+    </radialGradient>
+    <radialGradient id="joyCap" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#383D4A"/>
+      <stop offset="55%" stop-color="#191C23"/>
+      <stop offset="100%" stop-color="#0A0C10"/>
+    </radialGradient>
+    <linearGradient id="slimBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#383D48"/>
+      <stop offset="100%" stop-color="#191C23"/>
+    </linearGradient>
+    <linearGradient id="slimBtnLit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CFD9E8"/>
+    </linearGradient>
+    <linearGradient id="ringTrackMute" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#30B0FF"/>
+      <stop offset="47%" stop-color="#2EE46E"/>
+      <stop offset="53%" stop-color="#EB9A24"/>
+      <stop offset="100%" stop-color="#EB9A24"/>
+    </linearGradient>
+    <linearGradient id="ringPinkWhite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF30B0"/>
+      <stop offset="48%" stop-color="#FF30B0"/>
+      <stop offset="52%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="vuGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EE46E"/>
+      <stop offset="70%" stop-color="#2EE46E"/>
+      <stop offset="72%" stop-color="#FFC438"/>
+      <stop offset="88%" stop-color="#FFC438"/>
+      <stop offset="90%" stop-color="#FF3E36"/>
+      <stop offset="100%" stop-color="#FF3E36"/>
+    </linearGradient>
+    <filter id="ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="whiteGlow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Dark Backdrop -->
+  <rect width="1280" height="572" rx="16" fill="url(#bgCanvas)"/>
+
+  <!-- ===================================================================== -->
+  <!-- TOP CALLOUT LABELS (ENGLISH)                                          -->
+  <!-- ===================================================================== -->
+  <g font-size="11.5" text-anchor="middle">
+    <!-- Knob A -->
+    <text x="82" y="34" fill="#9AA5B8" font-weight="700">A · USB Audio</text>
+    <text x="82" y="50" fill="#6F7A8F" font-size="10.5">(keyboard native)</text>
+    <line x1="82" y1="58" x2="82" y2="202" stroke="#535D70" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="82" cy="202" r="2.5" fill="#7D889E"/>
+
+    <!-- Zone 1 -->
+    <text x="208" y="28" fill="#FFFFFF" font-weight="700">1 · Volume</text>
+    <text x="208" y="44" fill="#EB9A24" font-size="10.5" font-weight="600">Click: Mute</text>
+    <text x="208" y="59" fill="#8C97AB" font-size="9.5">Track / Orange</text>
+    <line x1="208" y1="67" x2="208" y2="204" stroke="#EB9A24" stroke-opacity="0.78" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="208" cy="204" r="2.5" fill="#EB9A24"/>
+
+    <!-- Zone 2 -->
+    <text x="302" y="28" fill="#FFFFFF" font-weight="700">2 · Pan</text>
+    <text x="302" y="44" fill="#DCE4F2" font-size="10.5">Click: Center</text>
+    <text x="302" y="59" fill="#8C97AB" font-size="9.5">White ± bright</text>
+    <line x1="302" y1="67" x2="302" y2="204" stroke="#DCE4F2" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="302" cy="204" r="2.5" fill="#DCE4F2"/>
+
+    <!-- Zone 3 -->
+    <text x="396" y="28" fill="#FFFFFF" font-weight="700">3 · Device</text>
+    <text x="396" y="44" fill="#2AB6F6" font-size="10.5" font-weight="600">Click: Solo</text>
+    <text x="396" y="59" fill="#8C97AB" font-size="9.5">Blue / White</text>
+    <line x1="396" y1="67" x2="396" y2="204" stroke="#2AB6F6" stroke-opacity="0.8" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="396" cy="204" r="2.5" fill="#2AB6F6"/>
+
+    <!-- Zone 4 -->
+    <text x="490" y="28" fill="#FFFFFF" font-weight="700">4 · Tempo</text>
+    <text x="490" y="44" fill="#FF66C4" font-size="10.5" font-weight="600">Click: Metronome</text>
+    <text x="490" y="59" fill="#8C97AB" font-size="9.5">Pink+White / Off</text>
+    <line x1="490" y1="67" x2="490" y2="204" stroke="#FF30B0" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="490" cy="204" r="2.5" fill="#FF30B0"/>
+
+    <!-- APP -->
+    <text x="620" y="34" fill="#DCE4F2" font-weight="700">APP</text>
+    <text x="620" y="50" fill="#808B9F" font-size="10">Standby / Exit</text>
+    <line x1="620" y1="58" x2="620" y2="195" stroke="#7A8599" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="620" cy="195" r="2.5" fill="#DCE4F2"/>
+
+    <!-- Apply -->
+    <text x="1020" y="34" fill="#FF6B6B" font-weight="700">✓ Apply</text>
+    <text x="1020" y="50" fill="#DCE4F2" font-size="10.5">Arm Track</text>
+    <line x1="1020" y1="58" x2="1020" y2="195" stroke="#E83A3A" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="1020" cy="195" r="2.5" fill="#FF6B6B"/>
+
+    <!-- Joystick -->
+    <text x="1146" y="28" fill="#FFFFFF" font-weight="700">Joystick</text>
+    <text x="1146" y="44" fill="#DCE4F2" font-size="10.5">◀▶ / Turn: Tracks</text>
+    <text x="1146" y="59" fill="#9AA5B8" font-size="10">▲▼: Scenes · Click: Arm</text>
+    <line x1="1146" y1="67" x2="1146" y2="213" stroke="#9AA5B8" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="1146" cy="213" r="2.5" fill="#DCE4F2"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FAITHFUL SL88 GT MK2 HARDWARE PANEL                                   -->
+  <!-- ===================================================================== -->
+  <!-- Top Black Lip + Signature Studiologic Orange Rear Trim -->
+  <rect x="24" y="124" width="1232" height="12" rx="5" fill="#181A20"/>
+  <rect x="24" y="129" width="1060" height="7" rx="2.5" fill="url(#orangeTrim)"/>
+  <rect x="1102" y="129" width="84" height="7" rx="2" fill="url(#orangeTrim)"/>
+  <rect x="1214" y="129" width="42" height="7" rx="2" fill="url(#orangeTrim)"/>
+  <!-- Main Matte Black Chassis -->
+  <rect x="24" y="136" width="1232" height="264" rx="8" fill="url(#chassisBody)" stroke="#2A2E38" stroke-width="1.5"/>
+  <!-- Subtle horizontal top bevel highlight -->
+  <line x1="30" y1="142" x2="1250" y2="142" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Vertical Thin White Divider (between A/B and Zones 1-4) -->
+  <line x1="142" y1="176" x2="142" y2="372" stroke="#8C94A3" stroke-width="1.2" opacity="0.72"/>
+
+  <!-- ─── KNOBS A & B (FAR LEFT) ─── -->
+  <g transform="translate(82, 236)">
+    <circle r="27" fill="#0B0D11" stroke="#363B47" stroke-width="2"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#4C5260" stroke-width="1.2"/>
+    <circle r="14" fill="none" stroke="#252933" stroke-width="1"/>
+    <text y="45" text-anchor="middle" fill="#B8C0CE" font-size="11" font-weight="700">A</text>
+  </g>
+
+  <g transform="translate(82, 324)">
+    <circle r="27" fill="#0B0D11" stroke="#E8EEF8" stroke-width="2.4" filter="url(#ledGlow)"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#687285" stroke-width="1.2"/>
+    <circle r="14" fill="none" stroke="#2B303C" stroke-width="1"/>
+    <text y="45" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">B</text>
+  </g>
+
+  <!-- ─── ZONES SECTION (1 to 4) ─── -->
+  <g transform="translate(349, 154)">
+    <rect x="-26" y="0" width="52" height="17" rx="3" fill="#C4CBD6"/>
+    <text x="0" y="12.5" text-anchor="middle" fill="#14161B" font-size="10" font-weight="800" letter-spacing="0.6">ZONES</text>
+    <circle cx="0" cy="25" r="4.8" fill="#B8C0CE"/>
+    <path d="M0,22.2 L0,27.2 M-2.2,25.2 L0,27.4 L2.2,25.2" fill="none" stroke="#14161B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="40" text-anchor="middle" fill="#8C94A3" font-size="9" font-weight="600">MUTE [ SOLO ]</text>
+  </g>
+
+  <!-- Zone 1 Knob -->
+  <g transform="translate(208, 240)">
+    <circle r="28" fill="#0B0D12" stroke="url(#ringTrackMute)" stroke-width="5.2" filter="url(#ledGlow)"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#3D4352" stroke-width="1.2"/>
+    <text y="46" text-anchor="middle" fill="#D5DCE8" font-size="11" font-weight="700">1</text>
+  </g>
+
+  <!-- Zone 2 Knob -->
+  <g transform="translate(302, 240)">
+    <circle r="28" fill="#0B0D12" stroke="#E8EEF8" stroke-width="4.8" filter="url(#ledGlow)"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#3D4352" stroke-width="1.2"/>
+    <text y="46" text-anchor="middle" fill="#D5DCE8" font-size="11" font-weight="700">2</text>
+  </g>
+
+  <!-- Zone 3 Knob -->
+  <g transform="translate(396, 240)">
+    <circle r="28" fill="#0B0D12" stroke="#2AB6F6" stroke-width="5.2" filter="url(#ledGlow)"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#3D4352" stroke-width="1.2"/>
+    <text y="46" text-anchor="middle" fill="#D5DCE8" font-size="11" font-weight="700">3</text>
+  </g>
+
+  <!-- Zone 4 Knob -->
+  <g transform="translate(490, 240)">
+    <circle r="28" fill="#0B0D12" stroke="url(#ringPinkWhite)" stroke-width="5.2" filter="url(#ledGlow)"/>
+    <circle r="20" fill="url(#knobCap)" stroke="#3D4352" stroke-width="1.2"/>
+    <text y="46" text-anchor="middle" fill="#D5DCE8" font-size="11" font-weight="700">4</text>
+  </g>
+
+  <!-- 4 Slim Horizontal Zone Transport Buttons -->
+  <g transform="translate(185, 304)">
+    <rect width="46" height="15" rx="3" fill="url(#slimBtn)" stroke="#484F5E" stroke-width="1"/>
+    <rect x="6" y="4" width="34" height="7" rx="2" fill="url(#slimBtnLit)" filter="url(#whiteGlow)"/>
+    <text x="23" y="34" text-anchor="middle" fill="#FFC438" font-size="14" font-weight="700">⇄</text>
+  </g>
+  <g transform="translate(279, 304)">
+    <rect width="46" height="15" rx="3" fill="url(#slimBtn)" stroke="#484F5E" stroke-width="1"/>
+    <rect x="11" y="5" width="24" height="5" rx="1.5" fill="#4A5263"/>
+    <text x="23" y="34" text-anchor="middle" fill="#DCE4F2" font-size="13" font-weight="700">■</text>
+  </g>
+  <g transform="translate(373, 304)">
+    <rect width="46" height="15" rx="3" fill="url(#slimBtn)" stroke="#484F5E" stroke-width="1"/>
+    <rect x="6" y="4" width="34" height="7" rx="2" fill="url(#slimBtnLit)" filter="url(#whiteGlow)"/>
+    <text x="23" y="34" text-anchor="middle" fill="#2EE46E" font-size="13" font-weight="700">▶</text>
+  </g>
+  <g transform="translate(467, 304)">
+    <rect width="46" height="15" rx="3" fill="url(#slimBtn)" stroke="#484F5E" stroke-width="1"/>
+    <rect x="11" y="5" width="24" height="5" rx="1.5" fill="#4A5263"/>
+    <text x="23" y="34" text-anchor="middle" fill="#FF3E36" font-size="14" font-weight="700">●</text>
+  </g>
+  <text x="349" y="362" text-anchor="middle" fill="#8C94A3" font-size="9" font-weight="600">SELECT [ ZOOM ]</text>
+
+  <!-- ===================================================================== -->
+  <!-- UNIFIED GLOSSY BLACK GLASS BEZEL                                      -->
+  <!-- ===================================================================== -->
+  <rect x="562" y="176" width="674" height="202" rx="11" fill="url(#glassBezel)" stroke="#292E39" stroke-width="1.5"/>
+  <line x1="574" y1="178" x2="1224" y2="178" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Left 3 Icons + Slim Buttons -->
+  <g transform="translate(598, 200)">
+    <rect x="13" y="0" width="18" height="15" rx="4" fill="none" stroke="#DCE4F2" stroke-width="1.6"/>
+    <polygon points="20,4 26,7.5 20,11" fill="#DCE4F2"/>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#4E5666" stroke-width="1"/>
+    <rect x="5" y="24" width="34" height="8" rx="2" fill="url(#slimBtnLit)" filter="url(#whiteGlow)"/>
+  </g>
+  <g transform="translate(598, 255)">
+    <text x="22" y="14" text-anchor="middle" fill="#FFBE52" font-size="16" font-weight="700">⚙</text>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#4A5263" stroke-width="1"/>
+    <rect x="8" y="25" width="28" height="6" rx="1.5" fill="#FFFFFF" opacity="0.88"/>
+  </g>
+  <g transform="translate(598, 310)">
+    <rect x="14" y="2" width="10" height="3" rx="1" fill="#DCE4F2"/>
+    <rect x="20" y="7" width="11" height="3" rx="1" fill="#DCE4F2"/>
+    <rect x="15" y="12" width="10" height="3" rx="1" fill="#DCE4F2"/>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#4A5263" stroke-width="1"/>
+    <rect x="8" y="25" width="28" height="6" rx="1.5" fill="#FFFFFF" opacity="0.72"/>
+  </g>
+
+  <!-- Center 320x240 Color LCD (EXACT 4:3 Ratio) -->
+  <g transform="translate(706, 190)">
+    <rect width="232" height="174" rx="3" fill="#0D1016" stroke="#232834" stroke-width="1.2"/>
+    <rect x="1" y="1" width="230" height="27" fill="#181C24"/>
+    <rect x="6" y="5" width="19" height="19" rx="3" fill="#2A3142" stroke="#5A6478" stroke-width="1"/>
+    <text x="15.5" y="17.5" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="700">LV</text>
+    <text x="30" y="17.5" fill="#C4CEDC" font-size="8.5" font-weight="700">ABLETON LIVE</text>
+    <text x="192" y="17.5" text-anchor="end" fill="#FFBE52" font-size="8.5" font-weight="700">120.0 BPM</text>
+    <text x="225" y="17.5" text-anchor="end" fill="#808A9C" font-size="8.5">4/4</text>
+    <rect x="1" y="28" width="230" height="2" fill="#30B0FF"/>
+    <rect x="1" y="30" width="6" height="58" fill="#30B0FF"/>
+    <rect x="7" y="30" width="224" height="58" fill="#12161C"/>
+    <text x="14" y="43" fill="#C4CEDC" font-size="8">TRK 1/8  MIDI</text>
+    <rect x="147" y="34" width="24" height="13" rx="2" fill="#262C36"/>
+    <text x="159" y="43.5" text-anchor="middle" fill="#707886" font-size="8" font-weight="700">M</text>
+    <rect x="174" y="34" width="24" height="13" rx="2" fill="#262C36"/>
+    <text x="186" y="43.5" text-anchor="middle" fill="#707886" font-size="8" font-weight="700">S</text>
+    <rect x="201" y="34" width="24" height="13" rx="2" fill="#E83A3A"/>
+    <text x="213" y="43.5" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="700">R</text>
+    <text x="14" y="66" fill="#FFFFFF" font-size="16" font-weight="700">Grand Piano</text>
+    <text x="14" y="81" fill="#2EE46E" font-size="8.5">&gt; Intro Chords</text>
+    <rect x="1" y="88" width="230" height="15" fill="#0E1117"/>
+    <rect x="9" y="90" width="214" height="4.5" rx="1" fill="#222834"/>
+    <rect x="9" y="90" width="162" height="4.5" rx="1" fill="url(#vuGrad)"/>
+    <rect x="180" y="90" width="2" height="4.5" fill="#FFFFFF"/>
+    <rect x="9" y="96.5" width="214" height="4.5" rx="1" fill="#222834"/>
+    <rect x="9" y="96.5" width="148" height="4.5" rx="1" fill="url(#vuGrad)"/>
+    <rect x="170" y="96.5" width="2" height="4.5" fill="#FFFFFF"/>
+    <rect x="7" y="107" width="106" height="32" rx="3" fill="#161A22"/>
+    <text x="13" y="118" fill="#808A9C" font-size="8">VOL</text>
+    <text x="107" y="118" text-anchor="end" fill="#FFFFFF" font-size="8">-2.4 dB</text>
+    <rect x="13" y="125" width="94" height="6" rx="1.5" fill="#282E3A"/>
+    <rect x="13" y="125" width="72" height="6" rx="1.5" fill="#30B0FF"/>
+    <rect x="119" y="107" width="106" height="32" rx="3" fill="#161A22"/>
+    <text x="125" y="118" fill="#808A9C" font-size="8">PAN</text>
+    <text x="219" y="118" text-anchor="end" fill="#FFFFFF" font-size="8">C</text>
+    <rect x="125" y="125" width="94" height="6" rx="1.5" fill="#282E3A"/>
+    <rect x="171" y="125" width="2" height="6" fill="#C4CEDC"/>
+    <rect x="1" y="143" width="230" height="30" fill="#181C24"/>
+    <circle cx="16" cy="158" r="5.5" fill="#242936" stroke="#FFC438" stroke-width="1.3"/>
+    <circle cx="33" cy="158" r="5.5" fill="#242936" stroke="#687285" stroke-width="1.2"/>
+    <circle cx="50" cy="158" r="5.5" fill="#242936" stroke="#2EE46E" stroke-width="1.4"/>
+    <circle cx="67" cy="158" r="5.5" fill="#242936" stroke="#687285" stroke-width="1.2"/>
+    <text x="120" y="161" text-anchor="middle" fill="#2EE46E" font-size="9.5" font-weight="700">004.1</text>
+    <text x="225" y="161" text-anchor="end" fill="#FFBE52" font-size="9">Chorus</text>
+  </g>
+
+  <!-- Right 3 Icons + Slim Buttons -->
+  <g transform="translate(998, 200)">
+    <text x="22" y="14" text-anchor="middle" fill="#FF6B6B" font-size="16" font-weight="800">✓</text>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#62343A" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(998, 255)">
+    <text x="22" y="14" text-anchor="middle" fill="#EB9A24" font-size="14" font-weight="800">✕</text>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#644A24" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(998, 310)">
+    <rect x="11" y="2" width="9" height="4.5" rx="1" fill="#DCE4F2"/>
+    <rect x="24" y="2" width="9" height="4.5" rx="1" fill="#DCE4F2"/>
+    <rect x="11" y="9.5" width="9" height="4.5" rx="1" fill="#DCE4F2"/>
+    <rect x="24" y="9.5" width="9" height="4.5" rx="1" fill="#DCE4F2"/>
+    <rect x="0" y="21" width="44" height="14" rx="2.5" fill="url(#slimBtn)" stroke="#4A5263" stroke-width="1"/>
+  </g>
+
+  <!-- Joystick -->
+  <g transform="translate(1146, 277)">
+    <circle r="52" fill="none" stroke="#767E8E" stroke-width="1.2" opacity="0.82"/>
+    <g stroke="#DCE4F2" stroke-width="1.2" fill="#DCE4F2" stroke-linecap="round">
+      <line x1="0" y1="-48" x2="0" y2="-58"/><polygon points="0,-60 -3.2,-54 3.2,-54" stroke="none"/>
+      <line x1="0" y1="48" x2="0" y2="58"/><polygon points="0,60 -3.2,54 3.2,54" stroke="none"/>
+      <line x1="-48" y1="0" x2="-58" y2="0"/><polygon points="-60,0 -54,-3.2 -54,3.2" stroke="none"/>
+      <line x1="48" y1="0" x2="58" y2="0"/><polygon points="60,0 54,-3.2 54,3.2" stroke="none"/>
+    </g>
+    <circle r="36" fill="#0A0C10" stroke="#363B47" stroke-width="2"/>
+    <circle r="27" fill="url(#joyCap)" stroke="#4C5362" stroke-width="1.2"/>
+    <circle r="19" fill="none" stroke="#222630" stroke-width="1"/>
+    <g transform="translate(47, 47)">
+      <circle r="8.5" fill="#E6ECF5"/>
+      <path d="M0,-4.2 L0,2.8 M-3.2,-0.2 L0,3 L3.2,-0.2 M-4,4.5 L4,4.5" fill="none" stroke="#090B0F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM CALLOUT LABELS (ENGLISH)                                       -->
+  <!-- ===================================================================== -->
+  <g font-size="11.5" text-anchor="middle">
+    <!-- Knob B -->
+    <line x1="82" y1="376" x2="82" y2="428" stroke="#E8EEF8" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="82" y="446" fill="#FFFFFF" font-weight="700">B · Timeline ±1</text>
+    <text x="82" y="462" fill="#B5C0D4" font-size="10.5">Click: Loop / 1.1</text>
+    <text x="82" y="477" fill="#FFBE52" font-size="10.5" font-weight="600">Hold: Undo</text>
+
+    <!-- Zone 1-4 Transport Buttons -->
+    <line x1="208" y1="346" x2="208" y2="428" stroke="#FFC438" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="208" y="448" fill="#FFC438" font-weight="700">⇄ Loop</text>
+    <text x="208" y="464" fill="#7D889E" font-size="10">LED when on</text>
+
+    <line x1="302" y1="346" x2="302" y2="428" stroke="#DCE4F2" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="302" y="448" fill="#DCE4F2" font-weight="700">■ Stop</text>
+    <text x="302" y="464" fill="#7D889E" font-size="10">LED stopped</text>
+
+    <line x1="396" y1="346" x2="396" y2="428" stroke="#2EE46E" stroke-opacity="0.8" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="396" y="448" fill="#2EE46E" font-weight="700">▶ Play / Stop</text>
+    <text x="396" y="464" fill="#7D889E" font-size="10">LED playing</text>
+
+    <line x1="490" y1="346" x2="490" y2="428" stroke="#FF3E36" stroke-opacity="0.8" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="490" y="448" fill="#FF3E36" font-weight="700">● Record</text>
+    <text x="490" y="464" fill="#7D889E" font-size="10">LED recording</text>
+
+    <!-- Global & DAW -->
+    <line x1="620" y1="354" x2="620" y2="428" stroke="#FFBE52" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="620" y="446" fill="#FFBE52" font-weight="700">⚙ Metronome</text>
+    <text x="620" y="463" fill="#A5B0C4" font-size="10.5">☰ Live status</text>
+
+    <!-- LCD Summary -->
+    <text x="822" y="446" fill="#DCE4F2" font-weight="700">320 × 240 Color LCD</text>
+    <text x="822" y="463" fill="#8C97AB" font-size="10.5">Stereo VU · Pop-up · Clip &amp; Scene</text>
+
+    <!-- Cancel & Home -->
+    <line x1="1020" y1="354" x2="1020" y2="428" stroke="#EB9A24" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="1020" y="446" fill="#EB9A24" font-weight="700">✕ Mute</text>
+    <text x="1020" y="463" fill="#A5B0C4" font-size="10.5">⊞ Redraw screen</text>
+
+    <!-- Joystick Click -->
+    <line x1="1146" y1="342" x2="1146" y2="428" stroke="#FF6B6B" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="1146" y="446" fill="#FF6B6B" font-weight="700">Joystick Click</text>
+    <text x="1146" y="463" fill="#DCE4F2" font-size="10.5">Arm Track</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM COLOR LEGEND STRIP                                             -->
+  <!-- ===================================================================== -->
+  <line x1="28" y1="504" x2="1252" y2="504" stroke="#222733" stroke-width="1"/>
+  <g transform="translate(46, 538)" font-size="11.5" fill="#A9B4C8">
+    <circle cx="6" cy="-4" r="5.5" fill="#30B0FF"/>
+    <text x="18" y="0">Track color (Vol)</text>
+
+    <circle cx="164" cy="-4" r="5.5" fill="#EB9A24"/>
+    <text x="176" y="0">Mute (Orange)</text>
+
+    <circle cx="298" cy="-4" r="5.5" fill="#2AB6F6"/>
+    <text x="310" y="0">Solo ON (Blue)</text>
+
+    <circle cx="436" cy="-4" r="5.5" fill="#E83A3A"/>
+    <text x="448" y="0">Arm / Rec (Red)</text>
+
+    <circle cx="596" cy="-4" r="5.5" fill="#FFFFFF"/>
+    <text x="608" y="0">Pan / Beats 2-4 (White)</text>
+
+    <circle cx="792" cy="-4" r="5.5" fill="#FF30B0"/>
+    <text x="804" y="0">Downbeat 1 (Pink · Metro ON)</text>
+
+    <circle cx="1044" cy="-4" r="5.5" fill="#2EE46E"/>
+    <text x="1056" y="0">Play / Active clip</text>
+  </g>
+</svg>

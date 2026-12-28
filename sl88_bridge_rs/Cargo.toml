@@ -1,0 +1,11 @@
+[package]
+name = "sl88-ableton"
+version = "0.2.0"
+edition = "2021"
+description = "Native high-speed Studiologic SL88 GT (SL Link App Mode) <-> Ableton Live 12 bridge"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
