@@ -1,10 +1,10 @@
-# SL88 GT × Ableton Live 12
+# SL mk2 × Ableton Live 12
 
 **English** · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)
 
-High-speed **SL Link App Mode** integration between the **Studiologic SL88 GT mk2** MIDI controller and **Ableton Live 12** on Windows — powered by a zero-dependency **native Rust engine** (`sl88-ableton.exe`) and an ultra-thin **Ableton Live Remote Script** (`SL88_GT_Link`).
+High-speed **SL Link App Mode** integration between the **Studiologic SL mk2** MIDI controller and **Ableton Live 12** on Windows — powered by a zero-dependency **native Rust engine** (`sl88-ableton.exe`) and an ultra-thin **Ableton Live Remote Script** (`SL88_GT_Link`).
 
-![SL88 GT mk2 Control Layout for Ableton Live 12](assets/sl88_gt_panel.svg)
+![SL mk2 Control Layout for Ableton Live 12](assets/sl88_gt_panel.svg)
 
 ---
 
@@ -26,7 +26,7 @@ High-speed **SL Link App Mode** integration between the **Studiologic SL88 GT mk
    - **Input**: **`None`** *(Rust owns USB Port 3 directly!)*
    - **Output**: **`None`**
 4. Under **MIDI Ports**, leave all checkboxes **unchecked** on **`SL (Port 3)`** (keep **Track** enabled on your main **`SL`** port for playing keys).
-5. On your **SL88 GT mk2**, press **`APP`** → select **`Ableton Live`**.
+5. On your **SL mk2**, press **`APP`** → select **`Ableton Live`**.
 
 > **Nothing else to run!** Every time you launch or close Ableton Live, the Rust engine starts and stops automatically in the background.
 
@@ -46,14 +46,14 @@ This compiles `sl88_bridge_rs` in `--release` mode and installs `SL88_GT_Link/*.
 
 ## Controls Overview
 
-| SL88 GT Control | Action in Ableton Live | LED Feedback |
+| SL mk2 Control | Action in Ableton Live | LED Feedback |
 | :--- | :--- | :--- |
 | **Zone 1–4 Buttons** (`⇄ ■ ▶ ●`) | **Loop** / **Stop** / **Play-Stop** / **Record** | White LEDs synced to transport |
 | **Zone 1 Encoder** | **Volume** · Click = **Mute** | **Track color** · **Orange** when Muted |
 | **Zone 2 Encoder** | **Pan** · Click = Center (**`C`**) | **Dim White** at center · **Bright White** panned |
 | **Zone 3 Encoder** | Prev / Next **Device** · Click = **Solo** | **Solo Blue** when Solo ON · **Dim White** if devices exist *(OFF otherwise)* |
 | **Zone 4 Encoder** | **Tempo (BPM)** ±1 · Click = **Metronome ON/OFF** | **Pink** (beat 1) + **White** (other beats) pulsing 10%→100% when ON · **OFF** when Metronome OFF |
-| **Knob A** *(keyboard native)* | SL88 GT USB audio output volume / mute | Native |
+| **Knob A** *(keyboard native)* | SL mk2 USB audio output volume / mute | Native |
 | **Knob B** *(far left)* | **Timeline ±1 bar** · Short click = **Loop start / `1.1`** · Long press (>1 s) = **Undo** | White LED ON when Ableton is connected |
 | **Joystick** | `◀ ▶` or turn = **Tracks** · `▲ ▼` = **Scenes** · Press = **Arm** | — |
 | **Global (`⚙`) / DAW (`☰`)** | `⚙` **Metronome ON/OFF** · `☰` *Free* | `⚙` Metronome · `☰` Ableton connected |
@@ -66,7 +66,7 @@ This compiles `sl88_bridge_rs` in `--release` mode and installs `SL88_GT_Link/*.
 ## Architecture
 
 ```text
-SL88_GT_Ableton/
+SL-mk2-to-ableton/
 ├── sl88_bridge_rs/              # Zero-dependency native Rust engine (WinMM SysEx + 1 ms timer)
 │   ├── Cargo.toml
 │   └── src/

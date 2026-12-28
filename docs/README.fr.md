@@ -1,10 +1,10 @@
-# SL88 GT × Ableton Live 12 — Notice Française
+# SL mk2 × Ableton Live 12 — Notice Française
 
 [English](../README.md) · **Français** · [Deutsch](README.de.md)
 
-Intégration haute vitesse en mode **App (SL Link)** entre le clavier maître **Studiologic SL88 GT mk2** et **Ableton Live 12** sous Windows — combinant un **moteur natif Rust** sans dépendance (`sl88-ableton.exe`) et un **Remote Script Python ultra-léger** (`SL88_GT_Link`).
+Intégration haute vitesse en mode **App (SL Link)** entre le clavier maître **Studiologic SL mk2** et **Ableton Live 12** sous Windows — combinant un **moteur natif Rust** sans dépendance (`sl88-ableton.exe`) et un **Remote Script Python ultra-léger** (`SL88_GT_Link`).
 
-![Schéma du panneau SL88 GT mk2 pour Ableton Live 12](../assets/sl88_gt_panel_fr.svg)
+![Schéma du panneau SL mk2 pour Ableton Live 12](../assets/sl88_gt_panel_fr.svg)
 
 ---
 
@@ -26,7 +26,7 @@ Intégration haute vitesse en mode **App (SL Link)** entre le clavier maître **
    - **Entrée** : **`Aucun`** *(c'est Rust qui pilote directement le port USB 3 !)*
    - **Sortie** : **`Aucun`**
 4. Dans **Ports d'entrée / Ports de sortie**, laissez toutes les cases **décochées** sur **`SL (Port 3)`** (gardez uniquement **Piste** cochée sur le port principal **`SL`** pour jouer).
-5. Sur votre **SL88 GT mk2**, appuyez sur **`APP`** → sélectionnez **`Ableton Live`**.
+5. Sur votre **SL mk2**, appuyez sur **`APP`** → sélectionnez **`Ableton Live`**.
 
 > **Rien d'autre à lancer !** Tout démarre et s'arrête désormais tout seul avec Ableton Live.
 
@@ -75,7 +75,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 | Molette | Rotation | Clic court | Appui long (> 1 s) |
 | :--- | :--- | :--- | :--- |
-| **Molette A** *(natif clavier)* | Volume de la sortie audio USB du SL88 GT | Mute sortie audio USB | — |
+| **Molette A** *(natif clavier)* | Volume de la sortie audio USB du SL mk2 | Mute sortie audio USB | — |
 | **Molette B** *(LED active si Ableton connecté)* | Déplace la **tête de lecture** mesure par mesure (`±1 mesure`) | Retour au **début de la boucle** *(ou `1.1` ; 2ᵉ clic → `1.1`)* | **Annuler (`Undo` / `Ctrl+Z`)** |
 
 ### Navigation — Joystick

@@ -1,10 +1,10 @@
-# SL88 GT × Ableton Live 12 — Deutsche Anleitung
+# SL mk2 × Ableton Live 12 — Deutsche Anleitung
 
 [English](../README.md) · [Français](README.fr.md) · **Deutsch**
 
-Ultraschnelle **SL Link App-Mode**-Integration zwischen dem **Studiologic SL88 GT mk2** MIDI-Controller und **Ableton Live 12** unter Windows — angetrieben von einer nativen **Rust-Engine** ohne externe Abhängigkeiten (`sl88-ableton.exe`) und einem extrem schlanken **Ableton Remote Script** (`SL88_GT_Link`).
+Ultraschnelle **SL Link App-Mode**-Integration zwischen dem **Studiologic SL mk2** MIDI-Controller und **Ableton Live 12** unter Windows — angetrieben von einer nativen **Rust-Engine** ohne externe Abhängigkeiten (`sl88-ableton.exe`) und einem extrem schlanken **Ableton Remote Script** (`SL88_GT_Link`).
 
-![SL88 GT mk2 Bedienfeld für Ableton Live 12](../assets/sl88_gt_panel_de.svg)
+![SL mk2 Bedienfeld für Ableton Live 12](../assets/sl88_gt_panel_de.svg)
 
 ---
 
@@ -26,7 +26,7 @@ Ultraschnelle **SL Link App-Mode**-Integration zwischen dem **Studiologic SL88 G
    - **Eingang**: **`Keine`** *(die Rust-Engine nutzt USB-Port 3 direkt!)*
    - **Ausgang**: **`Keine`**
 4. Lassen Sie unter **MIDI-Ports** bei **`SL (Port 3)`** alle Häkchen **deaktiviert** (behalten Sie **Track** auf dem Hauptport **`SL`** zum Spielen aktiviert).
-5. Drücken Sie auf dem **SL88 GT mk2** die Taste **`APP`** → wählen Sie **`Ableton Live`**.
+5. Drücken Sie auf dem **SL mk2** die Taste **`APP`** → wählen Sie **`Ableton Live`**.
 
 > **Nichts weiter zu starten!** Die Rust-Engine startet und beendet sich ab sofort automatisch mit Ableton Live.
 
@@ -75,7 +75,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 | Regler | Drehen | Kurzer Klick | Lang drücken (> 1 s) |
 | :--- | :--- | :--- | :--- |
-| **Regler A** *(Keyboard-nativ)* | USB-Audio-Ausgangslautstärke des SL88 GT | USB-Audio stummschalten | — |
+| **Regler A** *(Keyboard-nativ)* | USB-Audio-Ausgangslautstärke des SL mk2 | USB-Audio stummschalten | — |
 | **Regler B** *(weiße LED bei Verbindung)* | **Abspielposition** taktweise bewegen (`±1 Takt`) | Sprung zum **Loop-Start** *(oder Takt `1.1`; 2. Klick → `1.1`)* | **Rückgängig (`Undo` / `Strg+Z`)** |
 
 ### Navigation — Joystick

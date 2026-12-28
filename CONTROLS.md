@@ -1,14 +1,14 @@
-# SL88 GT → Ableton Live 12 Controls Reference
+# SL mk2 → Ableton Live 12 Controls Reference
 
 **English** · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [← Back to README](README.md)
 
-Complete visual & quick-reference guide for **SL88 GT mk2** controls in **App Mode (`Ableton Live`)**.
+Complete visual & quick-reference guide for **SL mk2** controls in **App Mode (`Ableton Live`)**.
 
 ---
 
 ## Panel Overview
 
-![SL88 GT mk2 Panel Map](assets/sl88_gt_panel.svg)
+![SL mk2 Panel Map](assets/sl88_gt_panel.svg)
 
 <details>
 <summary>Compact text layout (if SVG rendering is unavailable)</summary>
@@ -62,7 +62,7 @@ Complete visual & quick-reference guide for **SL88 GT mk2** controls in **App Mo
 
 | Knob | Turn | Short Click | Long Press (> 1 s) |
 | :--- | :--- | :--- | :--- |
-| **Knob A** *(keyboard native)* | SL88 GT USB audio output volume | Mute USB audio output | — |
+| **Knob A** *(keyboard native)* | SL mk2 USB audio output volume | Mute USB audio output | — |
 | **Knob B** *(white LED lit when Live connected)* | Scrub **playhead** bar by bar (`±1 bar`) | Jump to **Loop start** *(or `1.1`; 2nd click → `1.1`)* | **Undo** (`Ctrl+Z`) |
 
 ---
