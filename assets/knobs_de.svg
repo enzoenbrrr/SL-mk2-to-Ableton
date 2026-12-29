@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 246" width="880" height="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <!-- Card -->
+  <rect width="880" height="246" rx="12" fill="#141519" stroke="#262830" stroke-width="1"/>
+  <text x="28" y="30" fill="#6E7382" font-size="10" font-weight="600" letter-spacing="1.4">DREHREGLER &amp; ENCODER</text>
+
+  <!-- Left column: Knobs A & B -->
+  <g transform="translate(64, 92)">
+    <circle r="24" fill="#1D1F26" stroke="#3A3D49" stroke-width="3"/>
+    <circle r="16" fill="#121318" stroke="#2E313B" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#9CA3B2" font-size="11" font-weight="700">A</text>
+  </g>
+  <text x="104" y="88" fill="#D4D8E2" font-size="13" font-weight="600">USB-Audio</text>
+  <text x="104" y="106" fill="#7D8394" font-size="11">Keyboard-nativ</text>
+
+  <g transform="translate(64, 184)">
+    <circle r="24" fill="#1D1F26" stroke="#E5E7EB" stroke-width="3"/>
+    <circle r="16" fill="#121318" stroke="#3A3E4A" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">B</text>
+  </g>
+  <text x="104" y="172" fill="#FFFFFF" font-size="13" font-weight="600">Timeline ±1</text>
+  <text x="104" y="190" fill="#A1A7B8" font-size="11">Klick: Loop / 1.1</text>
+  <text x="104" y="206" fill="#F59E0B" font-size="11" font-weight="500">Halten: Undo</text>
+
+  <!-- Physical SL mk2 vertical divider -->
+  <line x1="256" y1="48" x2="256" y2="218" stroke="#2C2F3A" stroke-width="1.2"/>
+
+  <!-- ZONES header pill -->
+  <rect x="539" y="24" width="54" height="18" rx="4" fill="#23252E"/>
+  <text x="566" y="36.5" text-anchor="middle" fill="#9CA3B2" font-size="9.5" font-weight="700" letter-spacing="1">ZONES</text>
+
+  <!-- Zone 1: Volume / Mute (Split arc: Track Color + Mute Orange) -->
+  <g transform="translate(341, 108)">
+    <circle r="28" fill="#1A1C22"/>
+    <path d="M 0,-28 A 28,28 0 0,0 0,28" fill="none" stroke="#38BDF8" stroke-width="4.5"/>
+    <path d="M 0,-28 A 28,28 0 0,1 0,28" fill="none" stroke="#F59E0B" stroke-width="4.5"/>
+    <circle r="20" fill="#121318" stroke="#2D303B" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#E5E7EB" font-size="12" font-weight="700">1</text>
+  </g>
+  <text x="341" y="168" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Lautstärke</text>
+  <text x="341" y="188" text-anchor="middle" fill="#F59E0B" font-size="11.5" font-weight="500">Klick: Mute</text>
+  <text x="341" y="208" text-anchor="middle" fill="#7D8394" font-size="10.5">Spurfarbe · Orange</text>
+
+  <!-- Zone 2: Pan / Center (Neutral White ring) -->
+  <g transform="translate(491, 108)">
+    <circle r="28" fill="#1A1C22" stroke="#E5E7EB" stroke-width="4.5"/>
+    <circle r="20" fill="#121318" stroke="#2D303B" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#E5E7EB" font-size="12" font-weight="700">2</text>
+  </g>
+  <text x="491" y="168" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Panorama</text>
+  <text x="491" y="188" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="500">Klick: Mitte (C)</text>
+  <text x="491" y="208" text-anchor="middle" fill="#7D8394" font-size="10.5">Weiß dezent → hell</text>
+
+  <!-- Zone 3: Device / Solo (Solo Blue + subtle white) -->
+  <g transform="translate(641, 108)">
+    <circle r="28" fill="#1A1C22"/>
+    <path d="M 0,-28 A 28,28 0 0,0 0,28" fill="none" stroke="#2AB6F6" stroke-width="4.5"/>
+    <path d="M 0,-28 A 28,28 0 0,1 0,28" fill="none" stroke="#64748B" stroke-width="4.5"/>
+    <circle r="20" fill="#121318" stroke="#2D303B" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#E5E7EB" font-size="12" font-weight="700">3</text>
+  </g>
+  <text x="641" y="168" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Gerät</text>
+  <text x="641" y="188" text-anchor="middle" fill="#2AB6F6" font-size="11.5" font-weight="500">Klick: Solo</text>
+  <text x="641" y="208" text-anchor="middle" fill="#7D8394" font-size="10.5">Solo-Blau · Weiß</text>
+
+  <!-- Zone 4: Tempo / Metronome (Split Pink downbeat + White beats) -->
+  <g transform="translate(791, 108)">
+    <circle r="28" fill="#1A1C22"/>
+    <path d="M 0,-28 A 28,28 0 0,0 0,28" fill="none" stroke="#F43F9E" stroke-width="4.5"/>
+    <path d="M 0,-28 A 28,28 0 0,1 0,28" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    <circle r="20" fill="#121318" stroke="#2D303B" stroke-width="1"/>
+    <text y="4" text-anchor="middle" fill="#E5E7EB" font-size="12" font-weight="700">4</text>
+  </g>
+  <text x="791" y="168" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Tempo (BPM)</text>
+  <text x="791" y="188" text-anchor="middle" fill="#F472B6" font-size="11.5" font-weight="500">Klick: Metronom</text>
+  <text x="791" y="208" text-anchor="middle" fill="#7D8394" font-size="10.5">Pink + Weiß · Aus</text>
+</svg>

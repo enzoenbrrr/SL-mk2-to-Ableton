@@ -1,0 +1,11 @@
+[package]
+name = "sl-mk2-ableton"
+version = "26.12.29"
+edition = "2021"
+description = "Native high-speed Studiologic SL mk2 (SL Link App Mode) <-> Ableton Live 12 bridge"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"

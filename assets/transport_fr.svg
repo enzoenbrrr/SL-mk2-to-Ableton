@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <!-- Card -->
+  <rect width="880" height="186" rx="12" fill="#141519" stroke="#262830" stroke-width="1"/>
+  <text x="28" y="30" fill="#6E7382" font-size="10" font-weight="600" letter-spacing="1.4">BOUTONS SOUS LES MOLETTES</text>
+  <!-- Zone 1 -->
+  <g transform="translate(128, 0)">
+    <text x="0" y="60" text-anchor="middle" fill="#6E7382" font-size="11" font-weight="700">1</text>
+    <rect x="-32" y="70" width="64" height="18" rx="4" fill="#1F222A" stroke="#6B7280" stroke-width="1.2"/>
+    <rect x="-22" y="76" width="44" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="0" y="114" text-anchor="middle" fill="#F59E0B" font-size="16" font-weight="700">⇄</text>
+    <text x="0" y="140" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Loop</text>
+    <text x="0" y="159" text-anchor="middle" fill="#7D8394" font-size="11">LED si actif</text>
+  </g>
+  <!-- Zone 2 -->
+  <g transform="translate(336, 0)">
+    <text x="0" y="60" text-anchor="middle" fill="#6E7382" font-size="11" font-weight="700">2</text>
+    <rect x="-32" y="70" width="64" height="18" rx="4" fill="#1F222A" stroke="#343742" stroke-width="1.2"/>
+    <rect x="-22" y="76" width="44" height="6" rx="2" fill="#3A3E4B"/>
+    <text x="0" y="114" text-anchor="middle" fill="#D4D8E2" font-size="16" font-weight="700">■</text>
+    <text x="0" y="140" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Stop</text>
+    <text x="0" y="159" text-anchor="middle" fill="#7D8394" font-size="11">LED à l'arrêt</text>
+  </g>
+  <!-- Zone 3 -->
+  <g transform="translate(544, 0)">
+    <text x="0" y="60" text-anchor="middle" fill="#6E7382" font-size="11" font-weight="700">3</text>
+    <rect x="-32" y="70" width="64" height="18" rx="4" fill="#1F222A" stroke="#6B7280" stroke-width="1.2"/>
+    <rect x="-22" y="76" width="44" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="0" y="114" text-anchor="middle" fill="#22C55E" font-size="16" font-weight="700">▶</text>
+    <text x="0" y="140" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Play / Stop</text>
+    <text x="0" y="159" text-anchor="middle" fill="#7D8394" font-size="11">LED en lecture</text>
+  </g>
+  <!-- Zone 4 -->
+  <g transform="translate(752, 0)">
+    <text x="0" y="60" text-anchor="middle" fill="#6E7382" font-size="11" font-weight="700">4</text>
+    <rect x="-32" y="70" width="64" height="18" rx="4" fill="#1F222A" stroke="#343742" stroke-width="1.2"/>
+    <rect x="-22" y="76" width="44" height="6" rx="2" fill="#3A3E4B"/>
+    <text x="0" y="114" text-anchor="middle" fill="#EF4444" font-size="16" font-weight="700">●</text>
+    <text x="0" y="140" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Record</text>
+    <text x="0" y="159" text-anchor="middle" fill="#7D8394" font-size="11">LED en enregistrement</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+# Rust build artifacts
+sl_mk2_bridge_rs/target/
+installer_rs/target/
+**/*.rs.bk
+*.pdb
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Release packaging artifacts
+dist/
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

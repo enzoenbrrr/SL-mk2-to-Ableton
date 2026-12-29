@@ -1,0 +1,11 @@
+[package]
+name = "sl-mk2-ableton-setup"
+version = "26.12.29"
+edition = "2021"
+description = "Self-contained one-click Windows installer for Studiologic SL mk2 x Ableton Live 12"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"
